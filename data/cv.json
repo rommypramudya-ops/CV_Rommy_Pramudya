@@ -178,5 +178,31 @@
       "type": "Operational automation",
       "description": "Built and maintained reporting and control workflows with structured data, validation, monitoring logs, and deployment checks to support day-to-day finance operations."
     }
+  ],
+  "problemSolutions": [
+    {
+      "problem": "Complex problems and over-analysis",
+      "detail": "I naturally examine details, exceptions and process gaps. Sometimes, this can keep me refining a solution longer than necessary.",
+      "solution": "I use structured checklists, clear priorities and a practical definition of done. This helps me decide when the analysis is sufficient and move into execution.",
+      "strength": "Analytical problem-solving · Accountability"
+    },
+    {
+      "problem": "Ideas are not always communicated at the same speed I think",
+      "detail": "I can understand a process quickly, but may need more time to explain the logic clearly to other people.",
+      "solution": "I organise key points in writing, explain the process step by step and confirm shared understanding with stakeholders before moving forward.",
+      "strength": "Structured thinking · Clear process communication"
+    },
+    {
+      "problem": "Doing the work myself can feel faster than delegating",
+      "detail": "When a task is complex, my first instinct can be to handle it directly rather than spend time explaining it.",
+      "solution": "I document workflows, prepare reusable templates and define clear steps so knowledge can be shared and team members can work more independently.",
+      "strength": "Process improvement · Ownership"
+    },
+    {
+      "problem": "Different people may need different time to see the same urgency",
+      "detail": "I can become impatient when others do not immediately recognise a risk or process issue that seems clear to me.",
+      "solution": "I make more room for questions, listen to the other perspective and align on facts, impact and next actions instead of relying on assumptions.",
+      "strength": "Persistence · Fairness · Stakeholder awareness"
+    }
   ]
 }
