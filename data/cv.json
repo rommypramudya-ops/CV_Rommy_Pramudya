@@ -1,37 +1,44 @@
 {
   "name": "Rommy Pramudya",
-  "headline": "Corporate Credit Control · Accounts Receivable · Finance Operations · Process Improvement",
+  "headline": "Corporate Credit Control | Accounts Receivable | Collection & Process Improvement",
   "location": "Jakarta, Indonesia",
   "email": "rommy.pramudya@gmail.com",
   "phone": "+62 821 3087 1474",
   "linkedinUrl": "https://www.linkedin.com/in/rommy-pramudya-576b98b2",
-  "summary": "Corporate Credit Controller with experience across credit control, accounts receivable, billing, collection, and financial operations. Experienced in coordinating cross-functional teams, monitoring receivables and aging, resolving payment barriers, and improving control processes. Combines finance operations knowledge with a practical interest in workflow automation, data analysis, and digital tools.",
+  "summary": "Corporate Credit Controller with progressive experience in accounts receivable, billing, collection and finance operations across poultry, food, dairy and logistics environments. Currently coordinates credit control activities across multiple business units, with focus on AR aging visibility, collection follow-up, payment allocation and settlement control. Combines hands-on finance operations knowledge with practical digital process development, building reporting tools and workflow solutions using Google Sheets and Apps Script.",
   "skills": [
     {
       "group": "Credit & Receivables",
       "items": [
         "Corporate Credit Control",
-        "Accounts Receivable & Aging",
-        "Collection Strategy",
-        "Credit Risk Monitoring",
-        "Payment Allocation & Reconciliation"
+        "AR Aging & Collection Monitoring",
+        "Customer Credit Risk Follow-up",
+        "Invoice & Payment Reconciliation",
+        "Virtual Account Allocation",
+        "FIFO & Partial Settlement",
+        "Credit / Debit Note Handling"
       ]
     },
     {
-      "group": "Management & Analysis",
+      "group": "Operations & Coordination",
       "items": [
-        "Team & Task Force Coordination",
-        "Financial Reporting & Analysis",
-        "Stakeholder Management",
-        "Process Improvement & SOP"
+        "Cross-Functional Coordination",
+        "Credit Control Task Force",
+        "Customer Account Resolution",
+        "Billing & Invoice Control",
+        "Management Reporting",
+        "SOP & Process Improvement"
       ]
     },
     {
-      "group": "Digital Operations",
+      "group": "Digital Process & Reporting",
       "items": [
+        "AR Dashboard Development",
         "Workflow Automation",
-        "AR Dashboards & Data Reporting",
-        "Process Mapping"
+        "Google Sheets & Apps Script",
+        "Data Validation & Monitoring",
+        "Process Mapping",
+        "Operational Analytics"
       ]
     }
   ],
@@ -54,12 +61,13 @@
     }
   ],
   "technical": [
-    "Google Sheets & Apps Script",
+    "Google Sheets & Google Apps Script",
     "Microsoft Excel / Office",
-    "HTML, CSS, JavaScript, PHP, SQL / MySQL",
+    "HTML, CSS & JavaScript fundamentals",
+    "SQL / MySQL fundamentals",
     "MYOB",
     "Microsoft Dynamics AX",
-    "SAP overview"
+    "SAP (basic familiarity)"
   ],
   "experience": [
     {
@@ -68,12 +76,13 @@
       "location": "Indonesia",
       "period": "22 Sep 2025 – Present",
       "bullets": [
-        "Coordinate credit control and receivables monitoring across multiple business units, including feedmill, breeding, layer, hatchery, RPA, and food businesses.",
-        "Oversee AR aging, collection performance, customer payment follow-up, and operational reporting; coordinate resolution of overdue and disputed accounts.",
-        "Lead and coordinate the Credit Control Task Force, aligning follow-up actions, reporting, and process discipline across units.",
-        "Support improvement of payment allocation and settlement processes, including Virtual Account matching, invoice matching, FIFO allocation, and credit/debit note handling.",
-        "Drive digital process-improvement initiatives, including VECTRA / Credit Intelligence Center for AR visibility and STEER Customer Visit Monitoring for customer-visit tracking.",
-        "Develop and refine reporting, monitoring, and automation workflows using Google Sheets and Apps Script, with emphasis on data integrity and operational control."
+        "Coordinate credit control and accounts receivable monitoring across Feedmill Sidoarjo and Balaraja, COFA, Breeding, Layer and Hatchery, RPA, and Belfoods business operations.",
+        "Coordinate the Credit Control Task Force, aligning unit-level collection follow-up, overdue account review, issue escalation, and reporting discipline.",
+        "Monitor AR aging, collection progress, customer payment issues, and receivable exposure; work with operational and commercial stakeholders to follow up overdue and disputed accounts.",
+        "Support payment allocation and Auto Settlement process improvement, covering Virtual Account-to-invoice matching, FIFO fallback allocation, customer-code allocation, partial settlement, and Credit / Debit Note handling.",
+        "Initiate and develop VECTRA (Credit Intelligence Center), an AR monitoring and analysis dashboard with trend, customer trace, top-customer, location, and Task Force reporting views.",
+        "Develop STEER Customer Visit Monitoring to track customer coverage, visit activity, customer locations, and visit history for the Credit Control team.",
+        "Build and refine Google Sheets and Apps Script tools for reporting, data validation, monitoring, and workflow control; validate changes before deployment to operational users."
       ]
     },
     {
@@ -82,8 +91,8 @@
       "location": "Indonesia",
       "period": "2025 – Aug 2025",
       "bullets": [
-        "Supervised Food Services customer collection, invoicing, and invoice distribution / tukar faktur activities.",
-        "Prepared daily, weekly, and monthly revenue and AR aging reports; coordinated customer issue resolution to support payment."
+        "Supervised Accounts Receivable activities for Food Services customers, covering collection follow-up, invoicing, and invoice distribution / tukar faktur.",
+        "Prepared daily, weekly, and monthly revenue and AR aging reports; coordinated with customers and internal teams to resolve invoice and payment issues."
       ]
     },
     {
@@ -92,8 +101,8 @@
       "location": "Indonesia",
       "period": "2021 – 2025",
       "bullets": [
-        "Supervised customer collection, invoice issuance, invoice completeness, and distribution to customers.",
-        "Monitored revenue and AR aging on daily, weekly, and monthly cycles; coordinated with customers and internal teams to resolve payment issues."
+        "Supervised customer collection, invoice issuance, document completeness, and invoice distribution across assigned accounts.",
+        "Monitored revenue and AR aging through daily, weekly, and monthly reporting; coordinated with customers and internal teams to resolve payment barriers."
       ]
     },
     {
@@ -102,10 +111,10 @@
       "location": "Cikarang, Indonesia",
       "period": "2019 – 2021",
       "bullets": [
-        "Performed functional supervisory duties for the Billing team, including work control and schedule coordination.",
+        "Handled Accounts Receivable activities and performed functional coordination of Billing team work and schedules.",
         "Prepared invoice status reports through DOSS (Dryport One Stop System), monitored customer due dates, and maintained AR aging records.",
-        "Allocated customer payments in AR aging and MYOB; prepared domestic invoices and supported billing-system implementation.",
-        "Contributed to SOP and workflow / flowchart development."
+        "Allocated customer payments in AR aging and MYOB, prepared domestic invoices, and supported billing-system implementation.",
+        "Contributed to SOP preparation and workflow / flowchart development."
       ]
     },
     {
@@ -145,7 +154,29 @@
     }
   ],
   "development": [
-    "Finance & accounting systems: SAP overview, SAP Accounting, MYOB, Microsoft Dynamics AX",
-    "Programming / web fundamentals: JavaScript, HTML5, PHP OOP, CSS, SQL, MySQL, CodeIgniter"
+    "Finance systems: MYOB, Microsoft Dynamics AX, SAP (basic familiarity)",
+    "Web and programming fundamentals: JavaScript, HTML, CSS, PHP, SQL / MySQL"
+  ],
+  "initiatives": [
+    {
+      "name": "VECTRA — Credit Intelligence Center",
+      "type": "AR monitoring & management reporting",
+      "description": "Designed and developed a finance-facing dashboard to improve AR visibility and customer-level analysis, including Feedmill AR trends, customer trace, top-customer review, customer location, and Task Force reporting."
+    },
+    {
+      "name": "STEER — Customer Visit Monitoring",
+      "type": "Customer coverage & field monitoring",
+      "description": "Developed a customer-visit monitoring dashboard for the Credit Control team, combining customer master locations, visit records, map visualization, coverage KPIs, and visit history."
+    },
+    {
+      "name": "AR Allocation & Auto Settlement Improvement",
+      "type": "Receivables process control",
+      "description": "Contributed to the design and refinement of settlement logic for Virtual Account and invoice matching, FIFO allocation, customer-code fallback, partial payments, and Credit / Debit Note processing."
+    },
+    {
+      "name": "Google Sheets & Apps Script Workflow Tools",
+      "type": "Operational automation",
+      "description": "Built and maintained reporting and control workflows with structured data, validation, monitoring logs, and deployment checks to support day-to-day finance operations."
+    }
   ]
 }
