@@ -1,7 +1,68 @@
 const DATA_URL="./data/cv.json";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-async function init(){const root=document.getElementById("cvRoot");try{const r=await fetch(DATA_URL,{cache:"no-store"});if(!r.ok)throw Error("CV data unavailable");const d=await r.json();document.title=d.name+" | Professional Profile";root.innerHTML=render(d);document.getElementById("year").textContent=new Date().getFullYear();}catch(e){root.innerHTML='<div class="loading">Profile could not be loaded. Please try again later.</div>';console.error(e)}}
-function render(d){return `<section class="hero"><div><div class="eyebrow">Professional Profile</div><h1>${esc(d.name)}</h1><div class="role">${esc(d.headline)}</div><div class="contact-strip"><span>✉ <a href="mailto:${esc(d.email)}">${esc(d.email)}</a></span><span>☎ ${esc(d.phone)}</span><span>↗ <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener">LinkedIn profile</a></span></div></div><div class="hero-side"><img class="profile-photo" src="./profile-rommy-upload.jpg" alt="Portrait of ${esc(d.name)}"><div class="location">⌖ ${esc(d.location)}</div><div class="availability">FINANCE · CREDIT CONTROL</div></div></section><div class="layout"><aside class="side"><section class="panel"><h2 class="section-title">Professional Profile</h2><p class="summary">${esc(d.summary)}</p></section><section class="panel" id="expertise"><h2 class="section-title">Core Competencies</h2>${d.skills.map(g=>`<div class="skill-group"><h3>${esc(g.group)}</h3><div class="tags">${g.items.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div></div>`).join("")}</section><section class="panel"><h2 class="section-title">Languages</h2>${d.languages.map(x=>`<div class="language"><span>${esc(x.name)}</span><strong>${esc(x.level)}</strong></div>`).join("")}</section><section class="panel"><h2 class="section-title">Digital & Technical</h2><div class="tools">${d.technical.map(esc).join(" · ")}</div></section></aside><div class="maincol"><section class="panel" id="experience"><h2 class="section-title">Professional Experience</h2>${d.experience.map(j=>`<article class="job"><div class="job-head"><div><h3>${esc(j.title)}</h3><div class="company">${esc(j.company)} · ${esc(j.location)}</div></div><time>${esc(j.period)}</time></div><ul>${j.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></article>`).join("")}<div class="subsection" id="education"><h2 class="section-title">Education</h2><div class="education">${d.education.map(e=>`<div class="edu-card"><strong>${esc(e.degree)}</strong><span>${esc(e.school)}<br>${esc(e.period)} · ${esc(e.location)}</span></div>`).join("")}</div></div><div class="subsection"><h2 class="section-title">Professional Development</h2><div class="tools">${d.development.map(esc).join(" · ")}</div></div></section></div></div>`;}
+async function init(){
+ const root=document.getElementById("cvRoot");
+ try{
+  const response=await fetch(DATA_URL,{cache:"no-store"});
+  if(!response.ok) throw Error("CV data unavailable");
+  const d=await response.json();
+  document.title=d.name+" | Corporate Credit Control";
+  root.innerHTML=render(d);
+  document.getElementById("year").textContent=new Date().getFullYear();
+ }catch(error){
+  root.innerHTML='<div class="loading">The profile could not be loaded. Please try again later.</div>';
+  console.error(error);
+ }
+}
+function render(d){
+ return `
+ <section class="hero" id="contact">
+  <div class="hero-copy">
+   <div class="eyebrow"><span></span> PROFESSIONAL PROFILE</div>
+   <p class="hero-role">${esc(d.headline)}</p>
+   <h1>${esc(d.name)}</h1>
+   <p class="hero-note">Focused on good control, clear process and practical improvement.</p>
+   <div class="contact-strip">
+    <a href="mailto:${esc(d.email)}"><span class="contact-icon">✉</span>${esc(d.email)}</a>
+    <a href="tel:${esc(d.phone.replace(/[^+\\d]/g,""))}"><span class="contact-icon">☎</span>${esc(d.phone)}</a>
+    <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener"><span class="contact-icon">in</span>LinkedIn profile</a>
+   </div>
+   <div class="hero-actions"><button class="btn btn-primary" type="button" onclick="window.print()">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
+  </div>
+  <div class="hero-visual"><div class="photo-frame"><img class="profile-photo" src="./profile-rommy-upload.jpg" alt="Portrait of ${esc(d.name)}"></div><div class="photo-caption"><span class="status-dot"></span>${esc(d.location)}</div></div>
+ </section>
+ <section class="intro-card">
+  <div><div class="section-kicker">ABOUT</div><h2>Professional Summary</h2><p>${esc(d.summary)}</p></div>
+  <div class="focus-note"><span class="focus-label">MAIN FOCUS</span><strong>Credit Control</strong><strong>Receivables Management</strong><strong>Process Improvement</strong></div>
+ </section>
+ <div class="content-grid">
+  <aside class="sidebar">
+   <section class="panel" id="expertise"><div class="section-heading"><span>01</span><h2>Core Expertise</h2></div>
+    ${d.skills.map(g=>`<div class="skill-group"><h3>${esc(g.group)}</h3><div class="tags">${g.items.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div></div>`).join("")}
+   </section>
+   <section class="panel"><div class="section-heading"><span>02</span><h2>Languages</h2></div>
+    ${d.languages.map(x=>`<div class="language"><span>${esc(x.name)}</span><strong>${esc(x.level)}</strong></div>`).join("")}
+   </section>
+   <section class="panel"><div class="section-heading"><span>03</span><h2>Digital Tools</h2></div><p class="plain-list">${d.technical.map(esc).join(" · ")}</p></section>
+  </aside>
+  <div class="main-column">
+   <section class="panel" id="experience"><div class="section-heading"><span>04</span><h2>Professional Experience</h2></div>
+    <div class="timeline">${d.experience.map((job,i)=>`<article class="job"><div class="job-marker"></div><div class="job-head"><div><h3>${esc(job.title)}</h3><div class="company">${esc(job.company)}</div><div class="job-location">${esc(job.location)}</div></div><time>${esc(job.period)}</time></div><ul>${job.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></article>`).join("")}</div>
+   </section>
+   <section class="panel" id="education"><div class="section-heading"><span>05</span><h2>Education</h2></div><div class="education-grid">
+    ${d.education.map(e=>`<article class="edu-card"><div class="edu-period">${esc(e.period)}</div><h3>${esc(e.degree)}</h3><p>${esc(e.school)}</p><span>${esc(e.location)}</span></article>`).join("")}
+   </div><div class="development"><h3>Professional Development</h3><p class="plain-list">${d.development.map(esc).join(" · ")}</p></div></section>
+  </div>
+ </div>`;
+}
 document.getElementById("printBtn").addEventListener("click",()=>window.print());
-document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("mobile-open"));
+document.getElementById("menuBtn").addEventListener("click",()=>{
+ const nav=document.getElementById("mainNav");
+ const open=nav.classList.toggle("mobile-open");
+ document.getElementById("menuBtn").setAttribute("aria-expanded",String(open));
+});
+document.querySelectorAll("#mainNav a").forEach(link=>link.addEventListener("click",()=>{
+ document.getElementById("mainNav").classList.remove("mobile-open");
+ document.getElementById("menuBtn").setAttribute("aria-expanded","false");
+}));
 init();
