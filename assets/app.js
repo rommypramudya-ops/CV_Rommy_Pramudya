@@ -35,6 +35,7 @@ function render(d){
   <div><div class="section-kicker">ABOUT</div><h2>Professional Summary</h2><p>${esc(d.summary)}</p></div>
   <div class="focus-note"><span class="focus-label">MAIN FOCUS</span><strong>Credit Control</strong><strong>Receivables Management</strong><strong>Process Improvement</strong></div>
  </section>
+ <section class="panel initiatives-panel" id="initiatives"><div class="section-heading"><span>04</span><h2>Selected Digital & Process Initiatives</h2></div><div class="initiative-grid">${(d.initiatives||[]).map((item,i)=>`<article class="initiative"><div class="initiative-type">${esc(item.type)}</div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p></article>`).join("")}</div></section>
  <div class="content-grid">
   <aside class="sidebar">
    <section class="panel" id="expertise"><div class="section-heading"><span>01</span><h2>Core Expertise</h2></div>
@@ -46,10 +47,10 @@ function render(d){
    <section class="panel"><div class="section-heading"><span>03</span><h2>Digital Tools</h2></div><p class="plain-list">${d.technical.map(esc).join(" · ")}</p></section>
   </aside>
   <div class="main-column">
-   <section class="panel" id="experience"><div class="section-heading"><span>04</span><h2>Professional Experience</h2></div>
+   <section class="panel" id="experience"><div class="section-heading"><span>05</span><h2>Professional Experience</h2></div>
     <div class="timeline">${d.experience.map((job,i)=>`<article class="job"><div class="job-marker"></div><div class="job-head"><div><h3>${esc(job.title)}</h3><div class="company">${esc(job.company)}</div><div class="job-location">${esc(job.location)}</div></div><time>${esc(job.period)}</time></div><ul>${job.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></article>`).join("")}</div>
    </section>
-   <section class="panel" id="education"><div class="section-heading"><span>05</span><h2>Education</h2></div><div class="education-grid">
+   <section class="panel" id="education"><div class="section-heading"><span>06</span><h2>Education</h2></div><div class="education-grid">
     ${d.education.map(e=>`<article class="edu-card"><div class="edu-period">${esc(e.period)}</div><h3>${esc(e.degree)}</h3><p>${esc(e.school)}</p><span>${esc(e.location)}</span></article>`).join("")}
    </div><div class="development"><h3>Professional Development</h3><p class="plain-list">${d.development.map(esc).join(" · ")}</p></div></section>
   </div>
