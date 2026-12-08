@@ -89,3 +89,16 @@ footer{max-width:1160px;margin:0 auto;padding:20px 26px 32px;border-top:1px soli
 .initiative p{margin:0;color:#596678;font-size:10.5px;line-height:1.75}
 @media(max-width:700px){.initiative-grid{grid-template-columns:1fr}}
 @media print{.initiative-grid{grid-template-columns:1fr 1fr}.initiative{padding:11px}.initiative p{font-size:9px}}
+
+.approach-intro{margin:-8px 0 18px;color:#647083;font-size:11px;line-height:1.7}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.problem-card{padding:16px;border:1px solid #e8ebee;border-radius:8px;background:#fafaf9;break-inside:avoid}
+.problem-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}
+.problem-number{color:var(--copper);font:800 10px Manrope;letter-spacing:1px}
+.problem-strength{color:var(--blue);font-size:9px;font-weight:700;text-align:right}
+.problem-card h3{margin:0 0 7px;color:var(--navy);font:800 12px/1.45 Manrope}
+.problem-detail,.solution-block p{margin:0;color:#596678;font-size:10.5px;line-height:1.7}
+.solution-block{margin-top:13px;padding-top:11px;border-top:1px solid #e5e8eb}
+.solution-block>span{display:block;margin-bottom:5px;color:var(--copper);font:700 9px Manrope;letter-spacing:1px}
+@media(max-width:700px){.problem-grid{grid-template-columns:1fr}}
+@media print{.problem-grid{grid-template-columns:1fr 1fr}.problem-card{padding:11px}.problem-detail,.solution-block p{font-size:9px}}
