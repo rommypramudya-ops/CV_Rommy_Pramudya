@@ -1,0 +1,151 @@
+{
+  "name": "Rommy Pramudya",
+  "headline": "Corporate Credit Control · Accounts Receivable · Finance Operations · Process Improvement",
+  "location": "Jakarta, Indonesia",
+  "email": "rommy.pramudya@gmail.com",
+  "phone": "+62 851 7991 5600",
+  "linkedinUrl": "https://www.linkedin.com/in/rommy-pramudya-576b98b2",
+  "summary": "Corporate Credit Controller with experience across credit control, accounts receivable, billing, collection, and financial operations. Experienced in coordinating cross-functional teams, monitoring receivables and aging, resolving payment barriers, and improving control processes. Combines finance operations knowledge with a practical interest in workflow automation, data analysis, and digital tools.",
+  "skills": [
+    {
+      "group": "Credit & Receivables",
+      "items": [
+        "Corporate Credit Control",
+        "Accounts Receivable & Aging",
+        "Collection Strategy",
+        "Credit Risk Monitoring",
+        "Payment Allocation & Reconciliation"
+      ]
+    },
+    {
+      "group": "Management & Analysis",
+      "items": [
+        "Team & Task Force Coordination",
+        "Financial Reporting & Analysis",
+        "Stakeholder Management",
+        "Process Improvement & SOP"
+      ]
+    },
+    {
+      "group": "Digital Operations",
+      "items": [
+        "Workflow Automation",
+        "AR Dashboards & Data Reporting",
+        "Process Mapping"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Indonesia",
+      "level": "Native / Fluent"
+    },
+    {
+      "name": "English",
+      "level": "Fluent"
+    },
+    {
+      "name": "Korean",
+      "level": "Basic (Passive)"
+    },
+    {
+      "name": "Japanese",
+      "level": "Basic (Passive)"
+    }
+  ],
+  "technical": [
+    "Google Sheets & Apps Script",
+    "Microsoft Excel / Office",
+    "HTML, CSS, JavaScript, PHP, SQL / MySQL",
+    "MYOB",
+    "Microsoft Dynamics AX",
+    "SAP overview"
+  ],
+  "experience": [
+    {
+      "title": "Corporate Credit Controller",
+      "company": "PT Sreeya Sewu Indonesia, Tbk.",
+      "location": "Indonesia",
+      "period": "22 Sep 2025 – Present",
+      "bullets": [
+        "Coordinate credit control and receivables monitoring across multiple business units, including feedmill, breeding, layer, hatchery, RPA, and food businesses.",
+        "Oversee AR aging, collection performance, customer payment follow-up, and operational reporting; coordinate resolution of overdue and disputed accounts.",
+        "Lead and coordinate the Credit Control Task Force, aligning follow-up actions, reporting, and process discipline across units.",
+        "Support improvement of payment allocation and settlement processes, including Virtual Account matching, invoice matching, FIFO allocation, and credit/debit note handling.",
+        "Drive digital process-improvement initiatives, including VECTRA / Credit Intelligence Center for AR visibility and STEER Customer Visit Monitoring for customer-visit tracking.",
+        "Develop and refine reporting, monitoring, and automation workflows using Google Sheets and Apps Script, with emphasis on data integrity and operational control."
+      ]
+    },
+    {
+      "title": "SPV Account Receivable",
+      "company": "PT Greenfields Dairy Indonesia",
+      "location": "Indonesia",
+      "period": "2025 – Aug 2025",
+      "bullets": [
+        "Supervised Food Services customer collection, invoicing, and invoice distribution / tukar faktur activities.",
+        "Prepared daily, weekly, and monthly revenue and AR aging reports; coordinated customer issue resolution to support payment."
+      ]
+    },
+    {
+      "title": "SPV Account Receivable",
+      "company": "PT Sreeya Sewu Indonesia",
+      "location": "Indonesia",
+      "period": "2021 – 2025",
+      "bullets": [
+        "Supervised customer collection, invoice issuance, invoice completeness, and distribution to customers.",
+        "Monitored revenue and AR aging on daily, weekly, and monthly cycles; coordinated with customers and internal teams to resolve payment issues."
+      ]
+    },
+    {
+      "title": "Account Receivable",
+      "company": "PT Cikarang Inland Port",
+      "location": "Cikarang, Indonesia",
+      "period": "2019 – 2021",
+      "bullets": [
+        "Performed functional supervisory duties for the Billing team, including work control and schedule coordination.",
+        "Prepared invoice status reports through DOSS (Dryport One Stop System), monitored customer due dates, and maintained AR aging records.",
+        "Allocated customer payments in AR aging and MYOB; prepared domestic invoices and supported billing-system implementation.",
+        "Contributed to SOP and workflow / flowchart development."
+      ]
+    },
+    {
+      "title": "Billing Collection",
+      "company": "PT Cikarang Inland Port",
+      "location": "Cikarang, Indonesia",
+      "period": "2013 – 2018",
+      "bullets": [
+        "Prepared export and import invoices, container release documents, and KMT documentation.",
+        "Handled shipping-line billing, payment follow-up, invoice filing, and vessel-based PO / Job Order requests.",
+        "Updated CODECO database and reconciled gate activity reports against issued invoices."
+      ]
+    },
+    {
+      "title": "Credit Marketing Officer",
+      "company": "PT BCA Finance",
+      "location": "Bandung, Indonesia",
+      "period": "2013",
+      "bullets": [
+        "Built relationships with automotive sales partners and explained financing products to prospective customers.",
+        "Reviewed customer credit eligibility and supported marketing planning and execution."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor’s Degree – Economics & Management",
+      "school": "Universitas Widyatama",
+      "period": "2016 – 2020",
+      "location": "Bandung, Indonesia"
+    },
+    {
+      "degree": "Diploma III – Computer Engineering",
+      "school": "Politeknik Telkom (Telkom University)",
+      "period": "2008 – 2012",
+      "location": "Bandung, Indonesia"
+    }
+  ],
+  "development": [
+    "Finance & accounting systems: SAP overview, SAP Accounting, MYOB, Microsoft Dynamics AX",
+    "Programming / web fundamentals: JavaScript, HTML5, PHP OOP, CSS, SQL, MySQL, CodeIgniter"
+  ]
+}
