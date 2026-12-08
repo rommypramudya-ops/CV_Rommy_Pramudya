@@ -35,8 +35,6 @@ function render(d){
   <div><div class="section-kicker">ABOUT</div><h2>Professional Summary</h2><p>${esc(d.summary)}</p></div>
   <div class="focus-note"><span class="focus-label">MAIN FOCUS</span><strong>Credit Control</strong><strong>Receivables Management</strong><strong>Process Improvement</strong></div>
  </section>
- <section class="panel approach-panel" id="approach"><div class="section-heading"><span>04</span><h2>Problem & Solution Approach</h2></div><p class="approach-intro">I use self-awareness and structured methods to turn working challenges into practical improvements.</p><div class="problem-grid">${(d.problemSolutions||[]).map((item,i)=>`<article class="problem-card"><div class="problem-top"><span class="problem-number">0${i+1}</span><span class="problem-strength">${esc(item.strength)}</span></div><h3>${esc(item.problem)}</h3><p class="problem-detail">${esc(item.detail)}</p><div class="solution-block"><span>MY RESPONSE</span><p>${esc(item.solution)}</p></div></article>`).join("")}</div></section>
- <section class="panel initiatives-panel" id="initiatives"><div class="section-heading"><span>05</span><h2>Selected Digital & Process Initiatives</h2></div><div class="initiative-grid">${(d.initiatives||[]).map((item,i)=>`<article class="initiative"><div class="initiative-type">${esc(item.type)}</div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p></article>`).join("")}</div></section>
  <div class="content-grid">
   <aside class="sidebar">
    <section class="panel" id="expertise"><div class="section-heading"><span>01</span><h2>Core Expertise</h2></div>
@@ -55,9 +53,25 @@ function render(d){
     ${d.education.map(e=>`<article class="edu-card"><div class="edu-period">${esc(e.period)}</div><h3>${esc(e.degree)}</h3><p>${esc(e.school)}</p><span>${esc(e.location)}</span></article>`).join("")}
    </div><div class="development"><h3>Professional Development</h3><p class="plain-list">${d.development.map(esc).join(" · ")}</p></div></section>
   </div>
- </div>`;
+ </div>
+ <section class="additional-details" id="additionalDetails">
+  <div class="additional-heading"><div><div class="section-kicker">SUPPLEMENTARY PROFILE</div><h2>Additional Details</h2><p>More about my working approach and selected improvement initiatives.</p></div><button class="btn btn-outline details-toggle" id="detailsToggle" type="button" aria-expanded="false" aria-controls="detailsContent">Show details <span aria-hidden="true">＋</span></button></div>
+  <div class="details-content" id="detailsContent" hidden>
+    <section class="panel approach-panel" id="approach"><div class="section-heading"><span>08</span><h2>Problem & Solution Approach</h2></div><p class="approach-intro">I use self-awareness and structured methods to turn working challenges into practical improvements.</p><div class="problem-grid">${(d.problemSolutions||[]).map((item,i)=>`<article class="problem-card"><div class="problem-top"><span class="problem-number">0${i+1}</span><span class="problem-strength">${esc(item.strength)}</span></div><h3>${esc(item.problem)}</h3><p class="problem-detail">${esc(item.detail)}</p><div class="solution-block"><span>MY RESPONSE</span><p>${esc(item.solution)}</p></div></article>`).join("")}</div></section>
+    <section class="panel initiatives-panel" id="initiatives"><div class="section-heading"><span>09</span><h2>Selected Digital & Process Initiatives</h2></div><div class="initiative-grid">${(d.initiatives||[]).map((item,i)=>`<article class="initiative"><div class="initiative-type">${esc(item.type)}</div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p></article>`).join("")}</div></section>
+  </div>
+ </section>`;
 }
 document.getElementById("printBtn").addEventListener("click",()=>window.print());
+document.addEventListener("click",event=>{
+ const toggle=event.target.closest("#detailsToggle");
+ if(!toggle) return;
+ const content=document.getElementById("detailsContent");
+ const expanded=toggle.getAttribute("aria-expanded")==="true";
+ toggle.setAttribute("aria-expanded",String(!expanded));
+ content.hidden=expanded;
+ toggle.innerHTML=expanded?'Show details <span aria-hidden="true">＋</span>':'Hide details <span aria-hidden="true">−</span>';
+});
 document.getElementById("menuBtn").addEventListener("click",()=>{
  const nav=document.getElementById("mainNav");
  const open=nav.classList.toggle("mobile-open");
