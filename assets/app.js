@@ -1,4 +1,5 @@
 const DATA_URL="./data/cv.json";
+const browserContext=()=>({userAgent:navigator.userAgent,language:navigator.language||"",languages:(navigator.languages||[]).slice(0,5),timezone:Intl.DateTimeFormat().resolvedOptions().timeZone||"",screen:`${screen.width}x${screen.height}`,viewport:`${innerWidth}x${innerHeight}`,platform:navigator.platform||""});
 const ACTIVITY_ENDPOINT=document.querySelector('meta[name="cv-activity-endpoint"]')?.content?.trim();
 function trackActivity(type){
  if(!ACTIVITY_ENDPOINT) return;
@@ -6,7 +7,7 @@ function trackActivity(type){
   try{if(sessionStorage.getItem("cv_view_notified")==="1")return;sessionStorage.setItem("cv_view_notified","1");}catch(_){}
  }
  try{
-  fetch(ACTIVITY_ENDPOINT,{method:"POST",mode:"cors",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({type,path:location.pathname,referrer:document.referrer||""})}).catch(()=>{});
+  fetch(ACTIVITY_ENDPOINT,{method:"POST",mode:"cors",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({type,path:location.pathname,referrer:document.referrer||"",browser:browserContext()})}).catch(()=>{});
  }catch(_){}
 }
 function openPrintDialog(){trackActivity("download_intent");window.print();}
@@ -36,7 +37,8 @@ function render(d){
    <p class="hero-note">Focused on good control, clear process and practical improvement.</p>
    <div class="contact-strip">
     <a href="mailto:${esc(d.email)}"><span class="contact-icon">✉</span>${esc(d.email)}</a>
-    <a href="tel:${esc(d.phone.replace(/[^+\d]/g,""))}"><span class="contact-icon">☎</span>${esc(d.phone)}</a>
+    <span class="contact-item"><span class="contact-icon">☎</span>Phone: <strong>Hidden · Request access</strong></span>
+    <span class="contact-item"><span class="contact-icon">◷</span>Date of birth: <strong>Hidden · Request access</strong></span>
     <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener"><span class="contact-icon">in</span>LinkedIn profile</a>
    </div>
    <div class="hero-actions"><button id="downloadBtn" class="btn btn-primary" type="button">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
