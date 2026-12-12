@@ -1,0 +1,8 @@
+name = "cv-telegram-alerts"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+workers_dev = true
+
+# Set this to the exact public origin of the CV site before deployment.
+[vars]
+ALLOWED_ORIGIN = "https://rommypramudya-ops.github.io"

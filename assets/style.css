@@ -121,3 +121,5 @@ footer{max-width:1160px;margin:0 auto;padding:20px 26px 32px;border-top:1px soli
  .details-content .problem-card,.details-content .initiative{break-inside:avoid}
  .details-content .problem-grid,.details-content .initiative-grid{grid-template-columns:1fr 1fr}
 }
+
+.contact-item{display:inline-flex;align-items:center;gap:8px;color:#536174;font-size:11px}.contact-item strong{color:var(--navy);font-size:10px;font-weight:700}

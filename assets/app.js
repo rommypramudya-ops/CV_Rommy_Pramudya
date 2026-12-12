@@ -1,4 +1,16 @@
 const DATA_URL="./data/cv.json";
+const browserContext=()=>({userAgent:navigator.userAgent,language:navigator.language||"",languages:(navigator.languages||[]).slice(0,5),timezone:Intl.DateTimeFormat().resolvedOptions().timeZone||"",screen:`${screen.width}x${screen.height}`,viewport:`${innerWidth}x${innerHeight}`,platform:navigator.platform||""});
+const ACTIVITY_ENDPOINT=document.querySelector('meta[name="cv-activity-endpoint"]')?.content?.trim();
+function trackActivity(type){
+ if(!ACTIVITY_ENDPOINT) return;
+ if(type==="view"){
+  try{if(sessionStorage.getItem("cv_view_notified")==="1")return;sessionStorage.setItem("cv_view_notified","1");}catch(_){}
+ }
+ try{
+  fetch(ACTIVITY_ENDPOINT,{method:"POST",mode:"cors",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({type,path:location.pathname,referrer:document.referrer||"",browser:browserContext()})}).catch(()=>{});
+ }catch(_){}
+}
+function openPrintDialog(){trackActivity("download_intent");window.print();}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 async function init(){
  const root=document.getElementById("cvRoot");
@@ -9,6 +21,7 @@ async function init(){
   document.title=d.name+" | Corporate Credit Control";
   root.innerHTML=render(d);
   document.getElementById("year").textContent=new Date().getFullYear();
+  trackActivity("view");
  }catch(error){
   root.innerHTML='<div class="loading">The profile could not be loaded. Please try again later.</div>';
   console.error(error);
@@ -24,10 +37,10 @@ function render(d){
    <p class="hero-note">Focused on good control, clear process and practical improvement.</p>
    <div class="contact-strip">
     <a href="mailto:${esc(d.email)}"><span class="contact-icon">✉</span>${esc(d.email)}</a>
-    <a href="tel:${esc(d.phone.replace(/[^+\d]/g,""))}"><span class="contact-icon">☎</span>${esc(d.phone)}</a>
+    <span class="contact-item"><span class="contact-icon">☎</span>Phone: <strong>Hidden · Request access</strong></span>
     <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener"><span class="contact-icon">in</span>LinkedIn profile</a>
    </div>
-   <div class="hero-actions"><button class="btn btn-primary" type="button" onclick="window.print()">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
+   <div class="hero-actions"><button id="downloadBtn" class="btn btn-primary" type="button">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
   </div>
   <div class="hero-visual"><div class="photo-frame"><img class="profile-photo" src="./profile-rommy-upload.jpg" alt="Portrait of ${esc(d.name)}"></div><div class="photo-caption"><span class="status-dot"></span>${esc(d.location)}</div></div>
  </section>
@@ -62,8 +75,10 @@ function render(d){
   </div>
  </section>`;
 }
-document.getElementById("printBtn").addEventListener("click",()=>window.print());
+document.getElementById("printBtn").addEventListener("click",openPrintDialog);
 document.addEventListener("click",event=>{
+ const download=event.target.closest("#downloadBtn");
+ if(download){openPrintDialog();return;}
  const toggle=event.target.closest("#detailsToggle");
  if(!toggle) return;
  const content=document.getElementById("detailsContent");
