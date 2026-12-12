@@ -11,6 +11,14 @@ This Worker sends a Telegram message when:
 - A page-view event is a browser page load, not a verified human visitor. Crawlers and preview bots may also load the page.
 - Download/print alerts include the visitor IP observed by Cloudflare, browser user-agent, platform, language, timezone, screen size, viewport, and referrer. These are technical clues, not verified identity; they can be spoofed.
 
+## Deployment endpoint
+
+The Worker has been deployed to Cloudflare at:
+
+`https://cv-telegram-alerts.rommy-pramudya-6e1.workers.dev`
+
+The CV branch is configured to send activity events to this endpoint. Until both Telegram secrets are added, the Worker deliberately returns HTTP 503 and sends no notifications.
+
 ## Configure
 
 1. Set `ALLOWED_ORIGIN` in `wrangler.toml` to the exact origin of the deployed CV, without a trailing slash.
