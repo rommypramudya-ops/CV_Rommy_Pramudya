@@ -24,7 +24,7 @@ function render(d){
    <p class="hero-note">Focused on good control, clear process and practical improvement.</p>
    <div class="contact-strip">
     <a href="mailto:${esc(d.email)}"><span class="contact-icon">✉</span>${esc(d.email)}</a>
-    <a href="tel:${esc(d.phone.replace(/[^+\d]/g,""))}"><span class="contact-icon">☎</span>${esc(d.phone)}</a>
+    <span class="contact-item"><span class="contact-icon">☎</span>${esc(d.phone)}</span>
     <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener"><span class="contact-icon">in</span>LinkedIn profile</a>
    </div>
    <div class="hero-actions"><button class="btn btn-primary" type="button" onclick="window.print()">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
