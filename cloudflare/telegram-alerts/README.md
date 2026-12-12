@@ -9,7 +9,7 @@ This Worker sends a Telegram message when:
 - A browser print dialog / Save as PDF button click is a **download/print request**, not proof that a PDF was successfully saved.
 - Browser-native actions such as Ctrl+P, screenshots, copying text, Save Page, or downloading repository files directly are not reliably observable by this static-site integration.
 - A page-view event is a browser page load, not a verified human visitor. Crawlers and preview bots may also load the page.
-- The Worker does not send visitor IP addresses or full user-agent strings to Telegram.
+- Download/print alerts include the visitor IP observed by Cloudflare, browser user-agent, platform, language, timezone, screen size, viewport, and referrer. These are technical clues, not verified identity; they can be spoofed.
 
 ## Configure
 
@@ -29,3 +29,10 @@ This Worker sends a Telegram message when:
 ## Security notes
 
 The endpoint checks the exact browser Origin and accepts only two event types. CORS is not authentication: non-browser clients can forge requests and Origin headers. Before treating alerts as abuse-resistant, add a Cloudflare rate-limiting rule for this Worker and monitor Telegram delivery. Keep the Worker endpoint URL public; keep the Telegram bot token and chat ID secret.
+
+
+## Public/private CV fields
+
+- The phone number has been removed from `data/cv.json` and the public page displays a masked placeholder.
+- Date of birth is not present in the current CV data; it remains unpublished and should not be added to the public JSON.
+- This change does not yet provide an authenticated private-data release workflow. Do not store private values in the public repository.
