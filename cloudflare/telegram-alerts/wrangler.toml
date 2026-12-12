@@ -5,4 +5,4 @@ workers_dev = true
 
 # Set this to the exact public origin of the CV site before deployment.
 [vars]
-ALLOWED_ORIGIN = "https://YOUR-CV-DOMAIN"
+ALLOWED_ORIGIN = "https://rommypramudya-ops.github.io"
