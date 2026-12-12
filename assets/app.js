@@ -38,7 +38,6 @@ function render(d){
    <div class="contact-strip">
     <a href="mailto:${esc(d.email)}"><span class="contact-icon">✉</span>${esc(d.email)}</a>
     <span class="contact-item"><span class="contact-icon">☎</span>Phone: <strong>Hidden · Request access</strong></span>
-    <span class="contact-item"><span class="contact-icon">◷</span>Date of birth: <strong>Hidden · Request access</strong></span>
     <a href="${esc(d.linkedinUrl)}" target="_blank" rel="noopener"><span class="contact-icon">in</span>LinkedIn profile</a>
    </div>
    <div class="hero-actions"><button id="downloadBtn" class="btn btn-primary" type="button">Download CV / Save as PDF</button><a class="text-link" href="#experience">View experience ↓</a></div>
